@@ -1,0 +1,11 @@
+# Node dependencies
+/node_modules
+/package-lock.json
+
+# Logs
+npm-debug.log
+*.log
+
+# Jest coverage
+coverage/
+.jest/
